@@ -1,0 +1,14 @@
+C:\Users\Ксеня\sustemprogram\Lab1Sys\bin\Debug\net8.0\Lab1Sys.exe
+C:\Users\Ксеня\sustemprogram\Lab1Sys\bin\Debug\net8.0\Lab1Sys.deps.json
+C:\Users\Ксеня\sustemprogram\Lab1Sys\bin\Debug\net8.0\Lab1Sys.runtimeconfig.json
+C:\Users\Ксеня\sustemprogram\Lab1Sys\bin\Debug\net8.0\Lab1Sys.dll
+C:\Users\Ксеня\sustemprogram\Lab1Sys\bin\Debug\net8.0\Lab1Sys.pdb
+C:\Users\Ксеня\sustemprogram\Lab1Sys\obj\Debug\net8.0\Lab1Sys.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ксеня\sustemprogram\Lab1Sys\obj\Debug\net8.0\Lab1Sys.AssemblyInfoInputs.cache
+C:\Users\Ксеня\sustemprogram\Lab1Sys\obj\Debug\net8.0\Lab1Sys.AssemblyInfo.cs
+C:\Users\Ксеня\sustemprogram\Lab1Sys\obj\Debug\net8.0\Lab1Sys.csproj.CoreCompileInputs.cache
+C:\Users\Ксеня\sustemprogram\Lab1Sys\obj\Debug\net8.0\Lab1Sys.dll
+C:\Users\Ксеня\sustemprogram\Lab1Sys\obj\Debug\net8.0\refint\Lab1Sys.dll
+C:\Users\Ксеня\sustemprogram\Lab1Sys\obj\Debug\net8.0\Lab1Sys.pdb
+C:\Users\Ксеня\sustemprogram\Lab1Sys\obj\Debug\net8.0\Lab1Sys.genruntimeconfig.cache
+C:\Users\Ксеня\sustemprogram\Lab1Sys\obj\Debug\net8.0\ref\Lab1Sys.dll
